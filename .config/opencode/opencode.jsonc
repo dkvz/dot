@@ -13,6 +13,8 @@
       "find*": "allow",
       "rg*": "allow",
       "fd*": "allow",
+      "sort*": "allow",
+      "uniq*": "allow",
       "go build *": "allow",
       "go get *": "allow",
       "go mod *": "allow",
@@ -20,6 +22,7 @@
       "git log *": "allow",
       "git status *": "allow",
       "git show *": "allow",
+      "git ls-files *": "allow",
     }
   }
 }
