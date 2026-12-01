@@ -18,11 +18,16 @@
       "go build *": "allow",
       "go get *": "allow",
       "go mod *": "allow",
+      "go vet *": "allow",
+      "go test *": "allow",
       "gofmt *": "allow",
       "git log *": "allow",
       "git status *": "allow",
       "git show *": "allow",
       "git ls-files *": "allow",
+      "jq *": "allow",
+      "cargo *": "allow",
+      "bash -n *": "allow",
       "sudo *": "deny"
     }
   }
