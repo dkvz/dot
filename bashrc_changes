@@ -20,6 +20,7 @@ HISTFILESIZE=15000
 
 # Change the default editor for git:
 export GIT_EDITOR=vim
+export EDITOR=vim
 
 # Aliases
 # I tend to prefer using scripts rather than aliases
